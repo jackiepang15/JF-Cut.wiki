@@ -1,8 +1,4 @@
-In this page,we will present some Image Segmentation Results.
-
-In these experiments, the foreground and background are colored in magenta and green respectively, the cut results are highlighted in yellow.
-
-As you can see in the below. The results of image segmentation includes two parts.
+In this page, we present some results of Image Segmentation. (The foreground and background are colored in magenta and green respectively, the cut results are highlighted in yellow)
 
 The first part(Figuer(a)-(c)) contains standard datasets(from Middlebury) with provided energy function.
 ![SmallImage](http://d.hiphotos.baidu.com/album/w%3D2048%3Bq%3D90/sign=34dba3f50846f21fc9345953c21c5011/a686c9177f3e67092a2ca8f139c79f3df8dc5594.jpg)
