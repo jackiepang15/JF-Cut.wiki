@@ -1,3 +1,4 @@
 In this page, we present some of the volume-segmentation results.
 
-![Volume Segmentation](http://e.hiphotos.baidu.com/album/w%3D2048%3Bq%3D90/sign=9d7f426e4dc2d562f208d7edd329ab9e/eac4b74543a98226ebbbc7298882b9014a90eb42.jpg)
+<img width="300px" src="http://f.hiphotos.baidu.com/image/w%3D2048%3Bq%3D90/sign=356ca0df4e086e066aa8384b36304085/f11f3a292df5e0fe14d0b5ef5e6034a85fdf7217.jpg"/>&nbsp;&nbsp;
+<img width="300px" src="http://g.hiphotos.baidu.com/image/w%3D2048%3Bq%3D90/sign=5d6ba4b0dfc451daf6f60beb82c56917/d8f9d72a6059252d929421ea369b033b5ab5b958.jpg"/>
