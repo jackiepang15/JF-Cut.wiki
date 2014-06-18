@@ -9,7 +9,7 @@ The first part (Figuer(a)-(c)) contains standard datasets(from Middlebury) with 
 
 ![](http://f.hiphotos.baidu.com/image/w%3D2048%3Bq%3D90/sign=6a189b51a2ec08fa260014a76dd6061c/b2de9c82d158ccbff19a8ad41bd8bc3eb135413d.jpg)
 
-(b) Person - 600 * 450
+ (b) Person - 600 * 450
 
 ![](http://a.hiphotos.baidu.com/image/w%3D2048%3Bq%3D90/sign=a290acc0aad3fd1f3609a53a04761e6e/a8ec8a13632762d0d7189b51a2ec08fa513dc63d.jpg)
 
