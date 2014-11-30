@@ -65,7 +65,7 @@ Name | Total | 1 Thread 8 Threads | Total -/BK -/GC-1 -/GC-8
 flower | 29 | 18&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6 | 6&nbsp;&nbsp;&nbsp;4.7&nbsp;&nbsp;&nbsp;2.9&nbsp;&nbsp;&nbsp;1.0
 4 x 4 | 495 | 131&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;89 | 101&nbsp;&nbsp;&nbsp;4.9&nbsp;&nbsp;&nbsp;1.3&nbsp;&nbsp;&nbsp;0.9
 16 x 16 | 9850 | 2392&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1462 | 1575&nbsp;&nbsp;&nbsp;6.3&nbsp;&nbsp;&nbsp;1.5&nbsp;&nbsp;&nbsp;0.9
-person | 29 | 9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7 | 14&nbsp;&nbsp;&nbsp;2.1&nbsp;&nbsp;&nbsp;0.6&nbsp;&nbsp;&nbsp;0.5
+person | 29 | 9&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7 | 14&nbsp;&nbsp;&nbsp;2.1&nbsp;&nbsp;&nbsp;0.6&nbsp;&nbsp;&nbsp;0.5
 4 x 4 | 494 | 121&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;92 | 118&nbsp;&nbsp;&nbsp;4.2&nbsp;&nbsp;&nbsp;1.0&nbsp;&nbsp;&nbsp;0.8
 16 x 16 | 9111 | 2069&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1377 | 2417&nbsp;&nbsp;&nbsp;3.8&nbsp;&nbsp;&nbsp;0.9&nbsp;&nbsp;&nbsp;0.6
 sponge | 28 | 7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6 | 13&nbsp;&nbsp;&nbsp;2.2&nbsp;&nbsp;&nbsp;0.6&nbsp;&nbsp;&nbsp;0.5
@@ -79,7 +79,7 @@ babyface | 8940 | 2619&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1501 | 459&nbsp;&nbsp;&nbsp;
 2 x 2 x 2 | 809026 | 231592&nbsp;233656 | 5825&nbsp;&nbsp;&nbsp;138.9&nbsp;&nbsp;&nbsp;39.8&nbsp;&nbsp;&nbsp;40.1
 adhead | 23192 | 6517&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4149 | 980&nbsp;&nbsp;&nbsp;23.7&nbsp;&nbsp;&nbsp;6.6&nbsp;&nbsp;&nbsp;4.2
 2 x 2 x 2 | 223934 | 41414&nbsp;&nbsp;&nbsp;21274 | 7921&nbsp;&nbsp;&nbsp;28.3&nbsp;&nbsp;&nbsp;5.2&nbsp;&nbsp;&nbsp;2.7
-madagascar | 114673 | 29658&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12269 | 13730&nbsp;&nbsp;&nbsp;8.4&nbsp;&nbsp;&nbsp;2.2&nbsp;&nbsp;&nbsp;0.9
+madagascar | 114673 | 29658&nbsp;&nbsp;&nbsp;12269 | 13730&nbsp;&nbsp;&nbsp;8.4&nbsp;&nbsp;&nbsp;2.2&nbsp;&nbsp;&nbsp;0.9
 lta | 104006 | 32055&nbsp;&nbsp;&nbsp;13139 | 24275&nbsp;&nbsp;&nbsp;4.3&nbsp;&nbsp;&nbsp;1.3&nbsp;&nbsp;&nbsp;0.5
 timescapes | 18175 | 3640&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2741 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-
 the croods | 12603 | 2883&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2115 | 906&nbsp;&nbsp;&nbsp;13.9&nbsp;&nbsp;&nbsp;3.2&nbsp;&nbsp;&nbsp;2.3
