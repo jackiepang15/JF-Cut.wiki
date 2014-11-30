@@ -1,5 +1,5 @@
 #### GPU Based Methods
-Instance | CUDA | -Cut | Fast-Cut | JF-Cut | Speedup
+Instance | CUDA-Cut  | CUDA-Cut | Fast-Cut | JF-Cut | Speedup
 ---------- | ----------- | ----------- | ----------- | ----------- | ---------------
 Name | Accuracy | Time(ms) | Time(ms) | Time(ms) | -/CUDA -/Fast
 flower | 0.736 | 48.6 | 9.7 | 4.2 | 11.5&nbsp;&nbsp;&nbsp;2.3
@@ -61,8 +61,8 @@ The second table shows the convergence speed of different methods.
 #### CPU Based Methods
 Instance | BK | Grid-Cut | JF-Cut
 ------------ | ------------- | ------------- | -------------
-Name | Total | 1 Core 8 Cores | Total -/BK -/GC-1 -/GC-8
-flower | 29 | 18&nbsp;&nbsp;&nbsp;6 | 6&nbsp;&nbsp;&nbsp;4.7&nbsp;&nbsp;&nbsp;2.9&nbsp;&nbsp;&nbsp;1.0
+Name | Total | 1 Thread 8 Threads | Total -/BK -/GC-1 -/GC-8
+flower | 29 | 18&nbsp;&nbsp;&nbsp;&nbsp;6 | 6&nbsp;&nbsp;&nbsp;4.7&nbsp;&nbsp;&nbsp;2.9&nbsp;&nbsp;&nbsp;1.0
 4 x 4 | 495 | 131&nbsp;&nbsp;&nbsp;89 | 101&nbsp;&nbsp;&nbsp;4.9&nbsp;&nbsp;&nbsp;1.3&nbsp;&nbsp;&nbsp;0.9
 16 x 16 | 9850 | 2392&nbsp;&nbsp;&nbsp;1462 | 1575&nbsp;&nbsp;&nbsp;6.3&nbsp;&nbsp;&nbsp;1.5&nbsp;&nbsp;&nbsp;0.9
 person | 29 | 9&nbsp;&nbsp;&nbsp;7 | 14&nbsp;&nbsp;&nbsp;2.1&nbsp;&nbsp;&nbsp;0.6&nbsp;&nbsp;&nbsp;0.5
