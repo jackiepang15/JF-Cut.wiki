@@ -81,7 +81,7 @@ adhead | 23192 | 6517&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4149 | 980&nbsp;&nbsp;&nbsp;&
 2 x 2 x 2 | 223934 | 41414&nbsp;&nbsp;&nbsp;21274 | 7921&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;28.3&nbsp;&nbsp;&nbsp;5.2&nbsp;&nbsp;&nbsp;2.7
 madagascar | 114673 | 29658&nbsp;&nbsp;&nbsp;12269 | 13730&nbsp;&nbsp;&nbsp;8.4&nbsp;&nbsp;&nbsp;2.2&nbsp;&nbsp;&nbsp;0.9
 lta | 104006 | 32055&nbsp;&nbsp;&nbsp;13139 | 24275&nbsp;&nbsp;&nbsp;4.3&nbsp;&nbsp;&nbsp;1.3&nbsp;&nbsp;&nbsp;0.5
-timescapes | 18175 | 3640&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2741 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-
+timescapes | 18175 | 3640&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2741 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-
 the croods | 12603 | 2883&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2115 | 906&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;13.9&nbsp;&nbsp;&nbsp;3.2&nbsp;&nbsp;&nbsp;2.3
 life of pi | 11700 | 3925&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2162 | 209&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;55.9&nbsp;&nbsp;&nbsp;18.8&nbsp;&nbsp;&nbsp;10.3
 mrbrain | 3902 | 599&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;597 | 798&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.9&nbsp;&nbsp;&nbsp;0.8&nbsp;&nbsp;&nbsp;0.7
