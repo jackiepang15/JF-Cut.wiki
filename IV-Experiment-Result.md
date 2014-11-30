@@ -1,20 +1,20 @@
 #### GPU Based Methods
 Instance | CUDA-Cut | Fast-Cut | JF-Cut | Speedup
------------- | ------------- | ------------- | ------------- | -------------
-Name | Accuracy &nbsp;&nbsp;Time(ms) | Time(ms) | Time(ms) | -/CUDA -/Fast
-flower | 0.736&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;48.6 | 9.7 | 4.2 | 11.5&nbsp;&nbsp;&nbsp;2.3
-4 x 4 | 0.673&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;622.2 | 262.4 | 90.0 | 6.9&nbsp;&nbsp;&nbsp;2.9
-16 x 16 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 9636.7 | 2192.3 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4
-person | 0.358&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;73.9 | 20.9 | 10.0 | 7.4&nbsp;&nbsp;&nbsp;2.1
-4 x 4 | 0.674&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;612.0 | 290.9 | 120.7 | 5.1&nbsp;&nbsp;&nbsp;2.4
-16 x 16 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 12131.0 | 3403.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.6
-sponge | 1.000&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;48.7 | 5.4 | 4.4 | 11.0&nbsp;&nbsp;&nbsp;1.2
-4 x 4 | 0.973&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;637.3 | 151.7 | 31.4 | 20.3&nbsp;&nbsp;&nbsp;4.8
-16 x 16 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 3689.5 | 595.3 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2
-bone | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 5643.6 | 616.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.1
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 68712.3 | 6749.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.2
-liver | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 6211.4 | 585.7 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.6
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 165704.3 | 16441.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.1
+------------ | ------------- | ------------- | ------------- | ------------- | -------------
+Name | Accuracy | Time(ms) | Time(ms) | Time(ms) | -/CUDA -/Fast
+flower | 0.736 | 48.6 | 9.7 | 4.2 | 11.5&nbsp;&nbsp;&nbsp;2.3
+4 x 4 | 0.673 | 622.2 | 262.4 | 90.0 | 6.9&nbsp;&nbsp;&nbsp;2.9
+16 x 16 | - | - | 9636.7 | 2192.3 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4
+person | 0.358 | 73.9 | 20.9 | 10.0 | 7.4&nbsp;&nbsp;&nbsp;2.1
+4 x 4 | 0.674 | 612.0 | 290.9 | 120.7 | 5.1&nbsp;&nbsp;&nbsp;2.4
+16 x 16 | - | - | 12131.0 | 3403.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.6
+sponge | 1.000 | 48.7 | 5.4 | 4.4 | 11.0&nbsp;&nbsp;&nbsp;1.2
+4 x 4 | 0.973 | 637.3 | 151.7 | 31.4 | 20.3&nbsp;&nbsp;&nbsp;4.8
+16 x 16 | - | - | 3689.5 | 595.3 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.2
+bone | - | - | 5643.6 | 616.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.1
+2 x 2 x 2 | - | - | 68712.3 | 6749.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.2
+liver | - | - | 6211.4 | 585.7 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.6
+2 x 2 x 2 | - | - | 165704.3 | 16441.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.1
 babyface | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 7932.5 | 830.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.6
 2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 104277.6 | 11309.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.2
 adhead | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 17084.4 | 1654.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.3
