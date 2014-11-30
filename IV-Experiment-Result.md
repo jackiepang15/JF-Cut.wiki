@@ -30,7 +30,7 @@ The first Table shows the performance of CUDA-Cut, Fast-Cut and our method with 
 
 #### Convergence Speed
 Instance | Iterations | Iterations | Iterations | Ratios
------------- | ------------- | -------------
+------------ | ------------- | ------------- | ------------- | -------------
 Name | CUDA | Fast-Cut | JF-Cut | -/CUDA -/Fast
 flower | 155 | 41 | 10 | 15.5&nbsp;&nbsp;&nbsp;4.1
 4 x 4 | 232 | 174 | 81 | 2.9&nbsp;&nbsp;&nbsp;2.1
