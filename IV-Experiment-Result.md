@@ -1,5 +1,5 @@
 #### GPU Based Methods
-Instance | CUDA-Cut | Fast-Cut | JF-Cut | Speedup
+Instance | CUDA-Cut | CUDA-Cut | Fast-Cut | JF-Cut | Speedup
 ------------ | ------------- | ------------- | ------------- | ------------- | -------------
 Name | Accuracy | Time(ms) | Time(ms) | Time(ms) | -/CUDA -/Fast
 flower | 0.736 | 48.6 | 9.7 | 4.2 | 11.5&nbsp;&nbsp;&nbsp;2.3
@@ -15,17 +15,17 @@ bone | - | - | 5643.6 | 616.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.1
 2 x 2 x 2 | - | - | 68712.3 | 6749.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.2
 liver | - | - | 6211.4 | 585.7 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.6
 2 x 2 x 2 | - | - | 165704.3 | 16441.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.1
-babyface | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 7932.5 | 830.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.6
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 104277.6 | 11309.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.2
-adhead | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 17084.4 | 1654.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.3
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 115991.0 | 10511.7 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11.0
-madagascar | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 49559.9 | 24465.4 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.0
-lta | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 95605.9 | 51279.0 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9
-timescapes | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 357.2 | 78.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.5
-the croods | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 9410.7 | 1374.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.8
-life of pi | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 743.4 | 80.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.2
-mrbrain | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 9381.0 | 1226.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.7
-lobster | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- | 2892.9 | 321.5 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.0
+babyface | - | - | 7932.5 | 830.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.6
+2 x 2 x 2 | - | - | 104277.6 | 11309.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.2
+adhead | - | - | 17084.4 | 1654.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.3
+2 x 2 x 2 | - | - | 115991.0 | 10511.7 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;11.0
+madagascar | - | - | 49559.9 | 24465.4 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.0
+lta | - | - | 95605.9 | 51279.0 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9
+timescapes | - | - | 357.2 | 78.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.5
+the croods | - | - | 9410.7 | 1374.6 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.8
+life of pi | - | - | 743.4 | 80.9 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.2
+mrbrain | - | - | 9381.0 | 1226.2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.7
+lobster | - | - | 2892.9 | 321.5 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.0
 The first Table shows the performance of CUDA-Cut, Fast-Cut and our method with millisecond precision.
 
 #### Convergence Speed
