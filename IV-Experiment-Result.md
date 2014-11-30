@@ -29,33 +29,33 @@ lobster | - | - | 2892.9 | 321.5 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.0
 The first Table shows the performance of CUDA-Cut, Fast-Cut and our method with millisecond precision.
 
 #### Convergence Speed
-Instance | Iterations | Ratios
+Instance | Iterations | Iterations | Iterations | Ratios
 ------------ | ------------- | -------------
-Name | CUDA Fast-Cut JF-Cut | -/CUDA -/Fast
-flower | 155&nbsp;&nbsp;&nbsp;41&nbsp;&nbsp;&nbsp;10 | 15.5&nbsp;&nbsp;&nbsp;4.1
-4 x 4 | 232&nbsp;&nbsp;&nbsp;174&nbsp;&nbsp;&nbsp;81 | 2.9&nbsp;&nbsp;&nbsp;2.1
-16 x 16 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;516&nbsp;&nbsp;&nbsp;195 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.6
-person | 232&nbsp;&nbsp;&nbsp;100&nbsp;&nbsp;&nbsp;26 | 8.9&nbsp;&nbsp;&nbsp;3.8
-4 x 4 | 232&nbsp;&nbsp;&nbsp;203&nbsp;&nbsp;&nbsp;88 | 2.6&nbsp;&nbsp;&nbsp;2.3
-16 x 16 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;692&nbsp;&nbsp;&nbsp;366 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9
-sponge | 155&nbsp;&nbsp;&nbsp;31&nbsp;&nbsp;&nbsp;14 | 11.1&nbsp;&nbsp;&nbsp;2.2
-4 x 4 | 232&nbsp;&nbsp;&nbsp;114&nbsp;&nbsp;&nbsp;27 | 8.6&nbsp;&nbsp;&nbsp;4.2
-16 x 16 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;234&nbsp;&nbsp;&nbsp;84 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.8
-bone | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;265&nbsp;&nbsp;&nbsp;125 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;410&nbsp;&nbsp;&nbsp;184 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2
-liver | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;498&nbsp;&nbsp;&nbsp;170 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.9
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1721&nbsp;&nbsp;&nbsp;697 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5
-babyface | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;512&nbsp;&nbsp;&nbsp;194 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.6
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;876&nbsp;&nbsp;&nbsp;413 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1
-adhead | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;518&nbsp;&nbsp;&nbsp;197 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.6
-2 x 2 x 2 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;439&nbsp;&nbsp;&nbsp;175 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5
-madagascar | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1344&nbsp;&nbsp;&nbsp;609 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2
-lta | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1344&nbsp;&nbsp;&nbsp;668 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.0
-timescapes | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36&nbsp;&nbsp;&nbsp;13 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.8
-the croods | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;68&nbsp;&nbsp;&nbsp;34 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.0
-life of pi | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32&nbsp;&nbsp;&nbsp;10 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2
-mrbrain | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;516&nbsp;&nbsp;&nbsp;282 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8
-lobster | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;214&nbsp;&nbsp;&nbsp;104 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1
+Name | CUDA | Fast-Cut | JF-Cut | -/CUDA -/Fast
+flower | 155 | 41 | 10 | 15.5&nbsp;&nbsp;&nbsp;4.1
+4 x 4 | 232 | 174 | 81 | 2.9&nbsp;&nbsp;&nbsp;2.1
+16 x 16 | - | 516 | 195 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.6
+person | 232 | 100 | 26 | 8.9&nbsp;&nbsp;&nbsp;3.8
+4 x 4 | 232 | 203 | 88 | 2.6&nbsp;&nbsp;&nbsp;2.3
+16 x 16 | - | 692 | 366 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.9
+sponge | 155 | 31 | 14 | 11.1&nbsp;&nbsp;&nbsp;2.2
+4 x 4 | 232 | 114 | 27 | 8.6&nbsp;&nbsp;&nbsp;4.2
+16 x 16 | - | 234 | 84 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.8
+bone | - | 265 | 125 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1
+2 x 2 x 2 | - | 410 | 184 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2
+liver | - | 498 | 170 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.9
+2 x 2 x 2 | - | 1721 | 697 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5
+babyface | - | 512 | 194 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.6
+2 x 2 x 2 | - | 876 | 413 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1
+adhead | - | 518 | 197 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.6
+2 x 2 x 2 | - | 439 | 175 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5
+madagascar | - | 1344 | 609 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.2
+lta | - | 1344 | 668 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.0
+timescapes | - | 36 | 13 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.8
+the croods | - | 68 | 34 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.0
+life of pi | - | 32 | 10 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2
+mrbrain | - | 516 | 282 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.8
+lobster | - | 214 | 104 | -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.1
 The second table shows the convergence speed of different methods.
 
 #### CPU Based Methods
