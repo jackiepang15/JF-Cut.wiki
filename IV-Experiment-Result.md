@@ -89,7 +89,13 @@ lobster | 7028 | 1428&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;657 | 229&nbsp;&nbsp;&nbsp;&n
 The third table shows the performance  of BK, Grid-Cut and our method.
 
 #### Complexity Analysis
-Metric | Dimension | Block Size | Wave Push | Block-Wise
------------- | ------------- | ------------- | ------------- | -------------
-Name | CUDA | Fast-Cut | JF-Cut | -/CUDA -/Fast
+Metric | Dimension | Block Size | Wave Push | Wave Push | Block-Wise
+------------ | ------------- | ------------- | ------------- | ------------- | -------------
+- | - | - | CUDA | Fast-Cut | JF-Cut
+N | 2 | - | 0.25 | 0.25 | 4
+N | 3 | - | - | 0.13 | 6
+D | 2 | 16*16 | 16 | 16 | 256
+D | 2 | 32*32 | 32 | 32 | 1024
+D | 3 | 4*4*4 | - | 4 | 64
+D | 3 | 8*8*8 | - | 8 | 512
 
