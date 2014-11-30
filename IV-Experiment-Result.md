@@ -1,6 +1,6 @@
 #### GPU Based Methods
 Instance | CUDA-Cut | CUDA-Cut | Fast-Cut | JF-Cut | Speedup
------------- | ------------- | ------------- | ------------- | ------------- | -------------
+---------- | ----------- | ----------- | ----------- | ----------- | ---------------
 Name | Accuracy | Time(ms) | Time(ms) | Time(ms) | -/CUDA -/Fast
 flower | 0.736 | 48.6 | 9.7 | 4.2 | 11.5&nbsp;&nbsp;&nbsp;2.3
 4 x 4 | 0.673 | 622.2 | 262.4 | 90.0 | 6.9&nbsp;&nbsp;&nbsp;2.9
